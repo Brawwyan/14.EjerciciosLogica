@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ejercicios de logica de programacion de JavaScript</h1>
+    <button onclick="DiceNota()">Nota</button>
+    <button onclick="NotaMedia()">Nota media</button>
+    <script>
+        function DiceNota(){
+            let nota=prompt("Dime la nora numerica")
+            let notaNum=Number(nota)
+            if (notaNum<0 || notaNum > 10){
+                alert ("error");
+                return;
+            }
+            if (notaNum < 3){
+                alert ("Muy deficiente");
+            }
+            if (notaNum >= 3 && notaNum < 5){
+                alert ("Insuficiente");
+            }
+            if (notaNum >= 5 && notaNum < 6){
+                alert ("suficiente");
+            }
+            if (notaNum >= 6 && notaNum < 7){
+                alert ("Bien");
+            }
+            if (notaNum >= 7 && notaNum < 9){
+                alert ("Notable");
+            }
+            if (notaNum >= 9 && notaNum < 10){
+                alert ("Sobresaliente");
+            }
+            if (notaNum === 10){
+                alert ("Matricula de honor");
+            }
+        }
+        function NotaMedia(){
+            let nota1 = prompt("Dime la primera nota")
+            let nota2 = prompt("Dime la nota dos")
+            let nota3 = prompt("Dime la nora tres")
+            let suma = Number(Nota1) + Number(nota2) * Number(nota3)
+            let media = suma/3
+            if (media<0 || media > 10){
+                alert ("error");
+                return;
+            }
+            if (media < 3){
+                alert ("Muy deficiente");
+            }
+            if (media >= 3 && media < 5){
+                alert ("Insuficiente");
+            }
+            if (media >= 5 && media < 6){
+                alert ("suficiente");
+            }
+            if (media >= 6 && media < 7){
+                alert ("Bien");
+            }
+            if (media >= 7 && media < 9){
+                alert ("Notable");
+            }
+            if (media >= 9 && media < 10){
+                alert ("Sobresaliente");
+            }
+            if (media === 10){
+                alert ("Matricula de honor");
+            }
+        }
+    </script>
+</body>
+</html>
